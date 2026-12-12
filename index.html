@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elhamulhaq Haqiq — Software Engineer</title>
+  <meta name="description" content="Elhamulhaq Haqiq — Software Engineer and Computer Science graduate from Mazar-i-Sharif, Afghanistan. Ranked first in Computer Science at Aria University. Web development, databases, and software systems." />
+  <meta name="author" content="Elhamulhaq Haqiq" />
+  <meta name="keywords" content="Elhamulhaq Haqiq, Software Engineer, Web Developer, Computer Science, Aria University, Mazar-i-Sharif, Afghanistan, Portfolio" />
+  <meta name="theme-color" content="#070b14" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Elhamulhaq Haqiq — Software Engineer" />
+  <meta property="og:description" content="Computer Science graduate ranked first in every semester at Aria University. Building reliable, well-structured software." />
+  <meta property="og:image" content="profile.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='white'%3EEH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Elhamulhaq Haqiq",
+    "jobTitle": "Software Engineer",
+    "image": "profile.jpeg",
+    "email": "mailto:elhamulhaq2002@gmail.com",
+    "telephone": "+93711645700",
+    "address": { "@type": "PostalAddress", "addressLocality": "Mazar-i-Sharif", "addressCountry": "AF" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Aria University" },
+      { "@type": "CollegeOrUniversity", "name": "Balkh University" }
+    ],
+    "knowsLanguage": ["Persian", "English", "Pashto"]
+  }
+  </script>
+
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+  <!-- ============ ICON SPRITE ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+      <symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-layout" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol>
+      <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+      <symbol id="i-badge" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
+      <symbol id="i-bus" viewBox="0 0 24 24"><path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="logo" aria-label="Elhamulhaq Haqiq — home">
+        <span class="logo__mark">EH</span>
+        <span class="logo__text">Elhamulhaq<span class="logo__dot">.</span></span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#awards" class="nav__link">Awards</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li class="nav__cv-mobile"><a href="Elhamulhaq_cv.pdf" class="btn btn--primary btn--block" download="Elhamulhaq_Haqiq_CV.pdf"><svg class="i"><use href="#i-download"/></svg>Download CV</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <svg class="i i--sun"><use href="#i-sun"/></svg>
+          <svg class="i i--moon"><use href="#i-moon"/></svg>
+        </button>
+        <a href="Elhamulhaq_cv.pdf" class="btn btn--primary btn--sm nav__cv" download="Elhamulhaq_Haqiq_CV.pdf">
+          <svg class="i"><use href="#i-download"/></svg>Resume
+        </a>
+        <button class="icon-btn nav__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg class="i i--menu"><use href="#i-menu"/></svg>
+          <svg class="i i--close"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="status-pill reveal">
+            <span class="status-pill__dot"></span>
+            Available for software engineering roles
+          </span>
+
+          <h1 class="hero__title reveal">
+            <span class="hero__hello">Hi, I'm</span>
+            <span class="gradient-text">Elhamulhaq Haqiq</span>
+          </h1>
+
+          <p class="hero__role reveal">
+            <span class="mono">&gt;</span>
+            <span class="typed" id="typed" aria-live="polite">Software Engineer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__lead reveal">
+            Computer Science graduate who <strong>ranked first in every semester</strong> at Aria University.
+            I build well-structured software — from database design to clean, responsive web
+            interfaces — with an engineer's discipline for precision, planning and documentation.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a href="#projects" class="btn btn--primary">
+              View my work <svg class="i"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a href="Elhamulhaq_cv.pdf" class="btn btn--ghost" download="Elhamulhaq_Haqiq_CV.pdf">
+              <svg class="i"><use href="#i-download"/></svg> Download CV
+            </a>
+          </div>
+
+          <ul class="hero__meta reveal">
+            <li><svg class="i"><use href="#i-pin"/></svg>Mazar-i-Sharif, Afghanistan</li>
+            <li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:elhamulhaq2002@gmail.com">elhamulhaq2002@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="portrait">
+            <div class="portrait__ring" aria-hidden="true"></div>
+            <div class="portrait__frame">
+              <img src="profile.jpeg" alt="Portrait of Elhamulhaq Haqiq" width="1080" height="1080" fetchpriority="high" />
+            </div>
+
+            <div class="float-card float-card--tl">
+              <span class="float-card__icon"><svg class="i"><use href="#i-trophy"/></svg></span>
+              <div>
+                <strong>#1 Ranked</strong>
+                <small>Computer Science</small>
+              </div>
+            </div>
+
+            <div class="float-card float-card--br">
+              <span class="float-card__icon float-card__icon--alt"><svg class="i"><use href="#i-cap"/></svg></span>
+              <div>
+                <strong>Dual Bachelor's</strong>
+                <small>CS &amp; Engineering</small>
+              </div>
+            </div>
+
+            <div class="float-chip float-chip--code" aria-hidden="true">&lt;/&gt;</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue__mouse"><span class="scroll-cue__wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Highlights">
+      <div class="container stats__grid">
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="2">0</span></span>
+          <span class="stat__label">Bachelor's degrees</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num">#<span data-count="1">0</span></span>
+          <span class="stat__label">Rank in CS, every semester</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="5">0</span>+</span>
+          <span class="stat__label">Years of work experience</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="6">0</span></span>
+          <span class="stat__label">Certifications</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="3">0</span></span>
+          <span class="stat__label">Languages spoken</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="mono">01.</span> About me</span>
+          <h2 class="section__title">Engineering mindset, <span class="gradient-text">software focus</span></h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              I'm a software engineer from <strong>Mazar-i-Sharif, Afghanistan</strong>, holding two Bachelor's degrees —
+              <strong>Computer Science</strong> from Aria University and <strong>Hydro-Technical Engineering</strong>
+              from Balkh University — completed simultaneously.
+            </p>
+            <p>
+              My computer science training covers programming and object-oriented design, data structures and
+              algorithms, web and software development, database design with SQL, computer networks, operating
+              systems and cybersecurity fundamentals. For my final-year project I designed and built a
+              <strong>Transport Management System</strong> that digitalizes inter-provincial transport services.
+            </p>
+            <p>
+              My engineering background gives me a habit of careful calculation, structured planning and clear technical
+              reporting — qualities I bring to every codebase. I've also taught computer science to high-school students
+              and spent five years on WHO public-health campaigns, which shaped how I communicate, work in teams and
+              keep accurate records.
+            </p>
+
+            <ul class="about__facts">
+              <li><svg class="i"><use href="#i-pin"/></svg><span><small>Location</small>Mazar-i-Sharif, Afghanistan</span></li>
+              <li><svg class="i"><use href="#i-mail"/></svg><span><small>Email</small><a href="mailto:elhamulhaq2002@gmail.com">elhamulhaq2002@gmail.com</a></span></li>
+              <li><svg class="i"><use href="#i-globe"/></svg><span><small>Languages</small>Persian, English, Pashto</span></li>
+              <li><svg class="i"><use href="#i-briefcase"/></svg><span><small>Status</small>Open to opportunities</span></li>
+            </ul>
+          </div>
+
+          <div class="about__code reveal">
+            <div class="code-window">
+              <div class="code-window__bar">
+                <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+                <span class="code-window__title">engineer.js</span>
+              </div>
+<pre class="code-window__body"><code><span class="tk-k">const</span> <span class="tk-v">engineer</span> = {
+  <span class="tk-p">name</span>: <span class="tk-s">"Elhamulhaq Haqiq"</span>,
+  <span class="tk-p">role</span>: <span class="tk-s">"Software Engineer"</span>,
+  <span class="tk-p">based</span>: <span class="tk-s">"Mazar-i-Sharif, AF"</span>,
+  <span class="tk-p">degrees</span>: [
+    <span class="tk-s">"B.Sc. Computer Science"</span>,
+    <span class="tk-s">"B.Sc. Hydro-Technical Eng."</span>
+  ],
+  <span class="tk-p">stack</span>: [<span class="tk-s">"HTML"</span>, <span class="tk-s">"CSS"</span>, <span class="tk-s">"JavaScript"</span>, <span class="tk-s">"SQL"</span>],
+  <span class="tk-p">strengths</span>: [<span class="tk-s">"OOP"</span>, <span class="tk-s">"DSA"</span>, <span class="tk-s">"Databases"</span>],
+  <span class="tk-p">classRank</span>: <span class="tk-n">1</span>,
+  <span class="tk-p">openToWork</span>: <span class="tk-k">true</span>,
+};
+
+<span class="tk-v">engineer</span>.<span class="tk-f">build</span>(<span class="tk-s">"something great"</span>); <span class="tk-c">// 🚀</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="mono">02.</span> Skills</span>
+          <h2 class="section__title">Technical <span class="gradient-text">toolkit</span></h2>
+          <p class="section__sub">What I studied, practiced and delivered across computer science, IT and engineering.</p>
+        </header>
+
+        <div class="skills">
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><svg class="i"><use href="#i-code"/></svg></div>
+            <h3>Software Development</h3>
+            <p>Designing and writing maintainable programs with solid computer-science fundamentals.</p>
+            <ul class="chips">
+              <li>Programming</li><li>Object-Oriented Programming</li><li>Data Structures</li><li>Algorithms</li><li>Software Development</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><svg class="i"><use href="#i-layout"/></svg></div>
+            <h3>Web Development</h3>
+            <p>Building responsive, accessible interfaces for the web.</p>
+            <ul class="chips">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive Design</li><li>Web Applications</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><svg class="i"><use href="#i-database"/></svg></div>
+            <h3>Databases &amp; Data</h3>
+            <p>Modeling data, writing queries and turning records into insight.</p>
+            <ul class="chips">
+              <li>Database Design</li><li>Database Management</li><li>SQL</li><li>Data Analysis</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><svg class="i"><use href="#i-network"/></svg></div>
+            <h3>Systems &amp; Networks</h3>
+            <p>Understanding how software runs — from the OS to the network.</p>
+            <ul class="chips">
+              <li>Computer Networks</li><li>Operating Systems</li><li>Cybersecurity Fundamentals</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><svg class="i"><use href="#i-cpu"/></svg></div>
+            <h3>IT Support</h3>
+            <p>Keeping machines and users productive with hands-on troubleshooting.</p>
+            <ul class="chips">
+              <li>Hardware Troubleshooting</li><li>Software Troubleshooting</li><li>IT Support</li><li>Microsoft Office Suite</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><svg class="i"><use href="#i-file"/></svg></div>
+            <h3>Documentation &amp; Delivery</h3>
+            <p>Clear specs, reports and plans that keep projects on track.</p>
+            <ul class="chips">
+              <li>Technical Documentation</li><li>Digital Record Keeping</li><li>Report Writing</li><li>Project Planning</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="skills-extra">
+          <article class="skill-wide reveal">
+            <div class="skill-wide__head">
+              <div class="skill-card__icon skill-card__icon--alt"><svg class="i"><use href="#i-droplet"/></svg></div>
+              <div>
+                <h3>Hydro-Technical Engineering</h3>
+                <p>A second discipline that sharpens analytical and design thinking.</p>
+              </div>
+            </div>
+            <ul class="chips chips--alt">
+              <li>Hydraulic Engineering</li><li>Hydrology</li><li>Water Resources Management</li><li>Hydraulic Structures</li>
+              <li>Structural Analysis</li><li>Engineering Design</li><li>Engineering Drawing</li><li>Quantity Estimation</li><li>Project Management</li>
+            </ul>
+          </article>
+
+          <article class="skill-wide reveal">
+            <div class="skill-wide__head">
+              <div class="skill-card__icon skill-card__icon--warm"><svg class="i"><use href="#i-users"/></svg></div>
+              <div>
+                <h3>Personal &amp; Professional</h3>
+                <p>The skills that make teams work well together.</p>
+              </div>
+            </div>
+            <ul class="chips chips--warm">
+              <li>Communication</li><li>Teamwork</li><li>Problem Solving</li><li>Time Management</li><li>Teaching &amp; Mentoring</li><li>Continuous Learning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="mono">03.</span> Experience</span>
+          <h2 class="section__title">Where I've <span class="gradient-text">worked</span></h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__dot"><svg class="i"><use href="#i-monitor"/></svg></span>
+            <article class="card timeline__card">
+              <div class="timeline__top">
+                <div>
+                  <h3 class="timeline__role">Computer Teacher</h3>
+                  <p class="timeline__org">Rah-e-Noor Private High School</p>
+                </div>
+                <div class="timeline__meta">
+                  <span class="tag"><svg class="i"><use href="#i-calendar"/></svg>Dec 2025 — Jun 2026</span>
+                  <span class="timeline__loc"><svg class="i"><use href="#i-pin"/></svg>Mazar-i-Sharif, Afghanistan</span>
+                </div>
+              </div>
+              <ul class="bullets">
+                <li>Taught computer science and information technology subjects to students at different educational levels.</li>
+                <li>Prepared and delivered lessons, explaining computer concepts and practical skills.</li>
+                <li>Supported students in developing their digital literacy and technical abilities.</li>
+                <li>Assessed learning progress, provided guidance and feedback, and maintained a positive, engaging learning environment.</li>
+              </ul>
+              <ul class="chips chips--sm">
+                <li>Teaching</li><li>Computer Science</li><li>IT</li><li>Mentoring</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__dot"><svg class="i"><use href="#i-heart"/></svg></span>
+            <article class="card timeline__card">
+              <div class="timeline__top">
+                <div>
+                  <h3 class="timeline__role">Vaccinator</h3>
+                  <p class="timeline__org">World Health Organization (WHO)</p>
+                </div>
+                <div class="timeline__meta">
+                  <span class="tag"><svg class="i"><use href="#i-calendar"/></svg>Jul 2020 — Jul 2025</span>
+                  <span class="timeline__loc"><svg class="i"><use href="#i-pin"/></svg>Mazar-i-Sharif, Afghanistan</span>
+                </div>
+              </div>
+              <ul class="bullets">
+                <li>Participated in seasonal and campaign-based immunization programs, including Polio, Measles and COVID-19 vaccination campaigns.</li>
+                <li>Administered vaccines according to established protocols.</li>
+                <li>Educated communities on vaccination and disease prevention and supported public-health awareness activities.</li>
+                <li>Maintained accurate records and worked on project-based assignments during assigned campaigns.</li>
+              </ul>
+              <ul class="chips chips--sm">
+                <li>Record Keeping</li><li>Community Outreach</li><li>Teamwork</li><li>Protocols</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="mono">04.</span> Projects</span>
+          <h2 class="section__title">Things I've <span class="gradient-text">built &amp; researched</span></h2>
+        </header>
+
+        <!-- Featured project -->
+        <article class="project-featured reveal">
+          <div class="project-featured__info">
+            <span class="project-label">Featured · Final-year project</span>
+            <h3 class="project-featured__title">Transport Management System <span class="muted">(TMS)</span></h3>
+            <p class="project-featured__meta">
+              <svg class="i"><use href="#i-calendar"/></svg> Jun 2025 — Dec 2025
+              <span class="sep">•</span>
+              <svg class="i"><use href="#i-cap"/></svg> Aria University
+            </p>
+            <p>
+              A management platform that digitalizes transportation services between provinces. It gives transport
+              companies one place to run their entire operation — from selling tickets to tracking vehicles — improving
+              operational efficiency, simplifying transport processes and enabling better service management.
+            </p>
+
+            <ul class="modules">
+              <li><svg class="i"><use href="#i-file"/></svg>Ticket booking</li>
+              <li><svg class="i"><use href="#i-users"/></svg>Passenger registration</li>
+              <li><svg class="i"><use href="#i-badge"/></svg>Driver records</li>
+              <li><svg class="i"><use href="#i-route"/></svg>Travel routes</li>
+              <li><svg class="i"><use href="#i-calendar"/></svg>Departure &amp; arrival schedules</li>
+              <li><svg class="i"><use href="#i-bus"/></svg>Vehicle tracking</li>
+              <li><svg class="i"><use href="#i-chart"/></svg>Reporting</li>
+              <li><svg class="i"><use href="#i-shield"/></svg>User role management</li>
+            </ul>
+
+            <ul class="chips chips--sm">
+              <li>Software Development</li><li>System Design</li><li>Database Design</li><li>Role-Based Access</li><li>Reporting</li>
+            </ul>
+          </div>
+
+          <div class="project-featured__visual" aria-hidden="true">
+            <div class="mock">
+              <div class="mock__bar">
+                <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+                <span class="mock__url">tms / dashboard</span>
+              </div>
+              <div class="mock__body">
+                <aside class="mock__side">
+                  <span class="mock__brand"><svg class="i"><use href="#i-bus"/></svg>TMS</span>
+                  <span class="mock__nav is-active">Dashboard</span>
+                  <span class="mock__nav">Bookings</span>
+                  <span class="mock__nav">Passengers</span>
+                  <span class="mock__nav">Drivers</span>
+                  <span class="mock__nav">Routes</span>
+                  <span class="mock__nav">Schedules</span>
+                  <span class="mock__nav">Vehicles</span>
+                  <span class="mock__nav">Reports</span>
+                  <span class="mock__nav">Settings</span>
+                </aside>
+                <div class="mock__main">
+                  <div class="mock__tiles">
+                    <div class="mock__tile"><small>Tickets</small><b></b><i style="--w:72%"></i></div>
+                    <div class="mock__tile"><small>Trips</small><b></b><i style="--w:54%"></i></div>
+                    <div class="mock__tile"><small>Vehicles</small><b></b><i style="--w:86%"></i></div>
+                  </div>
+                  <div class="mock__chart">
+                    <span style="--h:40%"></span><span style="--h:62%"></span><span style="--h:48%"></span><span style="--h:78%"></span>
+                    <span style="--h:56%"></span><span style="--h:90%"></span><span style="--h:70%"></span><span style="--h:84%"></span>
+                  </div>
+                  <div class="mock__table">
+                    <div class="mock__row"><span>Route</span><span>Departure</span><span>Status</span></div>
+                    <div class="mock__row"><span>Mazar → Kabul</span><span>06:30</span><span class="pill pill--ok">On time</span></div>
+                    <div class="mock__row"><span>Mazar → Herat</span><span>08:00</span><span class="pill pill--info">Boarding</span></div>
+                    <div class="mock__row"><span>Mazar → Kunduz</span><span>09:15</span><span class="pill pill--warn">Scheduled</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__icon"><svg class="i"><use href="#i-book"/></svg></span>
+              <span class="tag">Research · 2025</span>
+            </div>
+            <h3>Impact of ChatGPT &amp; AI Tools on Scientific Research Quality</h3>
+            <p>
+              An academic research study at Aria University examining how ChatGPT and other artificial-intelligence tools
+              affect the quality of scientific research — including their role in improving research efficiency,
+              supporting academic activities and influencing the quality of scientific outputs.
+            </p>
+            <p class="project-card__meta"><svg class="i"><use href="#i-calendar"/></svg> Sep 2025 — Nov 2025 · Aria University</p>
+            <ul class="chips chips--sm"><li>Artificial Intelligence</li><li>Research Methodology</li><li>Data Analysis</li></ul>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__icon"><svg class="i"><use href="#i-monitor"/></svg></span>
+              <span class="tag">Exhibition · 2025</span>
+            </div>
+            <h3>Aria Technology Exhibition (ATX)</h3>
+            <p>
+              Took part in the Aria Technology Exhibition (ATX), Aria University's technology showcase, and was
+              awarded a Certificate of Participation.
+            </p>
+            <p class="project-card__meta"><svg class="i"><use href="#i-calendar"/></svg> Dec 2025 · Aria University</p>
+            <ul class="chips chips--sm"><li>Technology</li><li>Presentation</li><li>Innovation</li></ul>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__icon"><svg class="i"><use href="#i-code"/></svg></span>
+              <span class="tag">Learning · 2025</span>
+            </div>
+            <h3>Front-End Web Foundations</h3>
+            <p>
+              Completed SoloLearn's HTML, CSS and JavaScript track — the same front-end stack used to build this
+              portfolio: semantic markup, modern responsive layouts and interactive behaviour.
+            </p>
+            <p class="project-card__meta"><svg class="i"><use href="#i-calendar"/></svg> Jul 2025 · SoloLearn</p>
+            <ul class="chips chips--sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="mono">05.</span> Education</span>
+          <h2 class="section__title">Academic <span class="gradient-text">background</span></h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="card edu-card edu-card--primary reveal">
+            <div class="edu-card__head">
+              <span class="edu-card__icon"><svg class="i"><use href="#i-code"/></svg></span>
+              <span class="tag tag--accent">Ranked #1</span>
+            </div>
+            <h3>Bachelor of Computer Science</h3>
+            <p class="edu-card__school">Aria University</p>
+            <p class="edu-card__meta">
+              <span><svg class="i"><use href="#i-calendar"/></svg>Mar 2022 — Dec 2025</span>
+              <span><svg class="i"><use href="#i-pin"/></svg>Mazar-i-Sharif</span>
+              <span>EQF Level 6</span>
+            </p>
+            <ul class="chips chips--sm">
+              <li>Programming</li><li>OOP</li><li>Web Development</li><li>Software Development</li><li>Database Design</li><li>SQL</li>
+              <li>Data Structures &amp; Algorithms</li><li>Computer Networks</li><li>Operating Systems</li><li>Cybersecurity</li>
+              <li>IT Support</li><li>Data Analysis</li><li>Technical Documentation</li>
+            </ul>
+          </article>
+
+          <article class="card edu-card reveal">
+            <div class="edu-card__head">
+              <span class="edu-card__icon edu-card__icon--alt"><svg class="i"><use href="#i-droplet"/></svg></span>
+              <span class="tag">Engineering</span>
+            </div>
+            <h3>Bachelor of Hydro-Technical Engineering</h3>
+            <p class="edu-card__school">Balkh University</p>
+            <p class="edu-card__meta">
+              <span><svg class="i"><use href="#i-calendar"/></svg>Sep 2022 — Jul 2026</span>
+              <span><svg class="i"><use href="#i-pin"/></svg>Mazar-i-Sharif</span>
+              <span>EQF Level 6</span>
+            </p>
+            <ul class="chips chips--sm chips--alt">
+              <li>Hydraulic Engineering</li><li>Hydrology</li><li>Water Resources</li><li>Dams &amp; Hydraulic Structures</li>
+              <li>Canals &amp; Conveyance Systems</li><li>Structural Analysis</li><li>Engineering Drawing</li>
+              <li>Construction Supervision</li><li>Quantity Estimation</li><li>Project Management</li>
+            </ul>
+          </article>
+
+          <article class="card edu-card reveal">
+            <div class="edu-card__head">
+              <span class="edu-card__icon edu-card__icon--warm"><svg class="i"><use href="#i-book"/></svg></span>
+              <span class="tag">Top-ranked graduate</span>
+            </div>
+            <h3>High School Diploma</h3>
+            <p class="edu-card__school">Wazir Mohammad Akbar Khan Boys High School</p>
+            <p class="edu-card__meta">
+              <span><svg class="i"><use href="#i-calendar"/></svg>2008 — 2020</span>
+              <span><svg class="i"><use href="#i-pin"/></svg>Mazar-i-Sharif</span>
+              <span>EQF Level 4</span>
+            </p>
+            <ul class="chips chips--sm chips--warm">
+              <li>Mathematics</li><li>Natural Sciences</li><li>Social Sciences</li><li>English Language</li><li>Computer Studies</li><li>Languages &amp; Literature</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Languages -->
+        <div class="langs reveal">
+          <h3 class="langs__title"><svg class="i"><use href="#i-globe"/></svg> Languages</h3>
+          <div class="langs__grid">
+            <div class="lang">
+              <div class="lang__head"><strong>Persian</strong><span class="tag tag--accent">Native</span></div>
+              <div class="lang__bar"><span style="--w:100%"></span></div>
+              <small>Mother tongue</small>
+            </div>
+            <div class="lang">
+              <div class="lang__head"><strong>English</strong><span class="tag">B1</span></div>
+              <div class="lang__bar"><span style="--w:50%"></span></div>
+              <small>Independent user — listening, reading, speaking, writing</small>
+            </div>
+            <div class="lang">
+              <div class="lang__head"><strong>Pashto</strong><span class="tag">A2</span></div>
+              <div class="lang__bar"><span style="--w:33%"></span></div>
+              <small>Basic user — listening, reading, speaking, writing</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AWARDS & CERTIFICATIONS ============ -->
+    <section class="section section--alt" id="awards">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="mono">06.</span> Recognition</span>
+          <h2 class="section__title">Honours, awards &amp; <span class="gradient-text">certifications</span></h2>
+        </header>
+
+        <div class="awards">
+          <article class="award reveal">
+            <span class="award__icon"><svg class="i"><use href="#i-trophy"/></svg></span>
+            <span class="award__date">Dec 2025 · Aria University</span>
+            <h3>Academic Excellence in Computer Science</h3>
+            <p>Ranked first in the Computer Science program throughout all semesters for outstanding academic performance.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__icon"><svg class="i"><use href="#i-cap"/></svg></span>
+            <span class="award__date">Jul 2026 · Aria &amp; Balkh University</span>
+            <h3>Dual Bachelor's Degree Achievement</h3>
+            <p>Successfully completed two Bachelor's degrees simultaneously in Computer Science and Hydro-Technical Engineering.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__icon"><svg class="i"><use href="#i-award"/></svg></span>
+            <span class="award__date">Dec 2020 · Wazir Mohammad Akbar Khan High School</span>
+            <h3>High School Academic Achievement</h3>
+            <p>Graduated as the top-ranked student, achieving outstanding academic performance.</p>
+          </article>
+        </div>
+
+        <h3 class="sub-title reveal">Certifications</h3>
+        <ul class="certs">
+          <li class="cert reveal">
+            <span class="cert__icon"><svg class="i"><use href="#i-code"/></svg></span>
+            <div><strong>Certificate of Completion in HTML, CSS and JavaScript</strong><small>SoloLearn · Jul 2025</small></div>
+          </li>
+          <li class="cert reveal">
+            <span class="cert__icon"><svg class="i"><use href="#i-monitor"/></svg></span>
+            <div><strong>Certificate of Participation — Aria Technology Exhibition (ATX)</strong><small>Aria University · Dec 2025</small></div>
+          </li>
+          <li class="cert reveal">
+            <span class="cert__icon"><svg class="i"><use href="#i-badge"/></svg></span>
+            <div><strong>Certificate of Research Participation</strong><small>Aria University · Nov 2025</small></div>
+          </li>
+          <li class="cert reveal">
+            <span class="cert__icon"><svg class="i"><use href="#i-book"/></svg></span>
+            <div><strong>Certificate of Participation — Research Methodology Workshop</strong><small>Aria University · Sep 2025</small></div>
+          </li>
+          <li class="cert reveal">
+            <span class="cert__icon"><svg class="i"><use href="#i-file"/></svg></span>
+            <div><strong>Certificate of Recognition for Essay Writing</strong><small>Wazir Mohammad Akbar Khan High School · Dec 2019</small></div>
+          </li>
+          <li class="cert reveal">
+            <span class="cert__icon"><svg class="i"><use href="#i-award"/></svg></span>
+            <div><strong>Certificate of Appreciation for Academic &amp; Classroom Activities</strong><small>Wazir Mohammad Akbar Khan High School · Jul 2019</small></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__info reveal">
+            <span class="eyebrow"><span class="mono">07.</span> Contact</span>
+            <h2 class="section__title">Let's build something <span class="gradient-text">together</span></h2>
+            <p class="section__sub">
+              I'm open to software engineering roles, internships, freelance projects and collaborations.
+              Whether you have a question or an opportunity, my inbox is always open.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="contact__icon"><svg class="i"><use href="#i-mail"/></svg></span>
+                <div>
+                  <small>Email</small>
+                  <a href="mailto:elhamulhaq2002@gmail.com">elhamulhaq2002@gmail.com</a>
+                </div>
+                <button class="icon-btn icon-btn--sm copy-btn" type="button" data-copy="elhamulhaq2002@gmail.com" aria-label="Copy email address">
+                  <svg class="i i--copy"><use href="#i-copy"/></svg>
+                  <svg class="i i--check"><use href="#i-check"/></svg>
+                </button>
+              </li>
+              <li>
+                <span class="contact__icon"><svg class="i"><use href="#i-phone"/></svg></span>
+                <div>
+                  <small>Phone</small>
+                  <a href="tel:+93711645700">+93 711 645 700</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact__icon"><svg class="i"><use href="#i-pin"/></svg></span>
+                <div>
+                  <small>Location</small>
+                  <span>Mazar-i-Sharif, Afghanistan</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="card contact__form reveal" id="contact-form" novalidate>
+            <h3>Send a message</h3>
+            <div class="form-row">
+              <label class="field">
+                <span>Your name</span>
+                <input type="text" name="name" placeholder="John Doe" required autocomplete="name" />
+              </label>
+              <label class="field">
+                <span>Your email</span>
+                <input type="email" name="email" placeholder="john@example.com" required autocomplete="email" />
+              </label>
+            </div>
+            <label class="field">
+              <span>Subject</span>
+              <input type="text" name="subject" placeholder="Job opportunity / Project inquiry" required />
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Tell me about your project or role…" required></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--block">
+              <svg class="i"><use href="#i-send"/></svg> Send message
+            </button>
+            <p class="form-note" id="form-note" role="status">This opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo">
+        <span class="logo__mark">EH</span>
+        <span class="logo__text">Elhamulhaq<span class="logo__dot">.</span></span>
+      </a>
+      <p class="footer__copy">© <span id="year">2026</span> Elhamulhaq Haqiq. Designed &amp; built with <span class="heart" role="img" aria-label="love">❤️</span></p>
+      <div class="footer__links">
+        <a href="mailto:elhamulhaq2002@gmail.com" class="icon-btn icon-btn--sm" aria-label="Email"><svg class="i"><use href="#i-mail"/></svg></a>
+        <a href="tel:+93711645700" class="icon-btn icon-btn--sm" aria-label="Phone"><svg class="i"><use href="#i-phone"/></svg></a>
+        <a href="Elhamulhaq_cv.pdf" class="icon-btn icon-btn--sm" aria-label="Download CV" download="Elhamulhaq_Haqiq_CV.pdf"><svg class="i"><use href="#i-download"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><svg class="i"><use href="#i-arrow-up"/></svg></a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
