@@ -321,19 +321,21 @@
       });
     });
   }
-  function updatePhoneNumbers() {
-    // The phone number in the Contact section is language-independent.
-    // Keep the country code and every digit in Western numerals.
+  function updateContactDetails() {
+    // Keep the email and phone display identical in both language modes.
+    var email = document.querySelector('.contact__list a[href^="mailto:"]');
     var country = document.querySelector('.contact__list .phone-country-code');
     var local = document.querySelector('.contact__list .phone-local-number');
     var phone = document.querySelector('.contact__list .phone-number');
-    [country, local, phone].forEach(function (el) {
+    [email, country, local, phone].forEach(function (el) {
       if (!el) return;
       el.setAttribute('dir', 'ltr');
       el.style.setProperty('direction', 'ltr', 'important');
+      el.style.setProperty('text-align', 'left', 'important');
       el.style.setProperty('unicode-bidi', 'isolate', 'important');
       el.style.setProperty('writing-mode', 'horizontal-tb', 'important');
     });
+    if (email) email.textContent = 'elhamulhaq2002@gmail.com';
     if (country) country.textContent = '+93';
     if (local) local.textContent = '711645700';
   }
@@ -344,7 +346,7 @@
     document.documentElement.dir = dari ? 'rtl' : 'ltr';
     document.documentElement.classList.toggle('lang-fa', dari);
     translateText(dari ? 'fa' : 'en');
-    updatePhoneNumbers();
+    updateContactDetails();
     btn.textContent = dari ? 'EN' : 'دری';
     btn.setAttribute('aria-label', dari ? 'Switch language to English' : 'تغییر زبان به دری');
     btn.title = dari ? 'English' : 'دری';
@@ -362,7 +364,7 @@
     setLanguage(document.documentElement.lang === 'fa-AF' ? 'en' : 'fa');
   });
   var style = document.createElement('style');
-  style.textContent = '.language-toggle{min-width:42px;padding:0 10px;font-weight:700;font-size:13px}.lang-fa body{direction:rtl}.lang-fa .nav__links,.lang-fa .hero__meta,.lang-fa .about__facts,.lang-fa .contact__list{ text-align:right}.lang-fa .hero__content,.lang-fa .about__text,.lang-fa .contact__info,.lang-fa .contact__form{ text-align:right}.lang-fa .section__head{text-align:right}.lang-fa .timeline__card,.lang-fa .skill-card,.lang-fa .project-card,.lang-fa .edu-card,.lang-fa .award,.lang-fa .cert{text-align:right}.lang-fa .chips{direction:rtl}.lang-fa .eyebrow .mono{direction:ltr;display:inline-block}.lang-fa .hero__cta{justify-content:flex-start}.lang-fa .field{text-align:right}.lang-fa input,.lang-fa textarea{direction:rtl;text-align:right}.lang-fa .mock__body{direction:ltr}.lang-fa .logo{direction:ltr}.phone-number{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}.phone-link{direction:ltr;unicode-bidi:isolate}';
+  style.textContent = '.language-toggle{min-width:42px;padding:0 10px;font-weight:700;font-size:13px}.lang-fa body{direction:rtl}.lang-fa .nav__links,.lang-fa .hero__meta,.lang-fa .about__facts,.lang-fa .contact__list{ text-align:right}.lang-fa .hero__content,.lang-fa .about__text,.lang-fa .contact__info,.lang-fa .contact__form{ text-align:right}.lang-fa .section__head{text-align:right}.lang-fa .timeline__card,.lang-fa .skill-card,.lang-fa .project-card,.lang-fa .edu-card,.lang-fa .award,.lang-fa .cert{text-align:right}.lang-fa .chips{direction:rtl}.lang-fa .eyebrow .mono{direction:ltr;display:inline-block}.lang-fa .hero__cta{justify-content:flex-start}.lang-fa .field{text-align:right}.lang-fa input,.lang-fa textarea{direction:rtl;text-align:right}.lang-fa .mock__body{direction:ltr}.lang-fa .logo{direction:ltr}.phone-number{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}.phone-link{direction:ltr;unicode-bidi:isolate}.contact__list li:nth-child(-n+2)>div{text-align:left!important;direction:ltr!important;align-items:flex-start}.contact__list li:nth-child(-n+2)>div>a{direction:ltr!important;text-align:left!important;unicode-bidi:isolate;display:inline-block;white-space:nowrap}';
   document.head.appendChild(style);
   function refreshDynamicLabels() {
     var dari = document.documentElement.lang === 'fa-AF';
