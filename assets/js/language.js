@@ -206,7 +206,7 @@
     });
   }
   function updatePhoneNumbers(dari) {
-    var localDigits = '۰۱۲۳۴۵۶۷۸۹';
+    var localDigits = '०१२३४५६७८९';
     document.querySelectorAll('.phone-link').forEach(function (link) {
       link.setAttribute('dir', 'ltr');
       link.style.setProperty('direction', 'ltr', 'important');
