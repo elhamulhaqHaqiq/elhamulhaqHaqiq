@@ -339,9 +339,8 @@
       var grouped = digits.length === 9
         ? digits.slice(0, 3) + ' ' + digits.slice(3, 6) + ' ' + digits.slice(6)
         : digits;
-      local.textContent = dari
-        ? grouped.replace(/[0-9]/g, function (digit) { return persianDigits[Number(digit)]; })
-        : grouped;
+      // Keep phone digits in Western numerals in both language modes.
+      local.textContent = grouped;
     }
   }
 
