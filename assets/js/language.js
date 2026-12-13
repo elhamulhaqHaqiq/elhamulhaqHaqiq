@@ -197,9 +197,9 @@
     document.querySelectorAll('input,textarea,button,a,[aria-label],[title]').forEach(function(el){
       attrs.forEach(function(attr){
         if (!el.hasAttribute(attr)) return;
-        var key = 'attr:'+attr;
-        if (!el.dataset[key]) el.dataset[key] = el.getAttribute(attr);
-        var val = el.dataset[key];
+        var key = 'data-original-' + attr;
+        if (!el.hasAttribute(key)) el.setAttribute(key, el.getAttribute(attr));
+        var val = el.getAttribute(key);
         if (lang === 'en') el.setAttribute(attr,val);
         else Object.keys(dict).sort(function(a,b){return b.length-a.length;}).forEach(function(k){val=val.split(k).join(dict[k]);}), el.setAttribute(attr,val);
       });
