@@ -286,6 +286,12 @@
   "Academic": "اکادمیک",
   "Hydro-Technical Engineer": "انجنیر هایدروتخنیک",
   "Let's build something together": "بیایید باهم چیزی بسازیم",
+  "I'm a software engineer from": "من انجنیر نرم‌افزار از",
+  "Mazar → Kabul": "مزارشریف به کابل",
+  "Mazar → Herat": "مزارشریف به هرات",
+  "Mazar → Kunduz": "مزارشریف به کندز",
+  "Switch language to English": "تغییر زبان به انگلیسی",
+  "Elhamulhaq Haqiq — Software Engineer": "الهام الحق حقیق — انجنیر نرم‌افزار",
 };
   var btn = document.getElementById('language-toggle');
   if (!btn) return;
