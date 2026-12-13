@@ -150,6 +150,15 @@
   /* ---------- Typing effect ---------- */
   var typed = document.getElementById('typed');
   var roles = ['Software Engineer', 'Web Developer', 'Database Designer', 'Problem Solver', 'Hydro-Technical Engineer'];
+  var dariRoles = ['انجنیر نرم‌افزار', 'انکشاف‌دهنده وب', 'طراح پایگاه داده', 'حل‌کننده مشکلات', 'انجنیر هایدروتخنیک'];
+  var isDari = document.documentElement.lang === 'fa-AF';
+  document.addEventListener('portfolio-language-change', function (event) {
+    isDari = event.detail.language === 'fa';
+    roles = isDari
+      ? dariRoles
+      : ['Software Engineer', 'Web Developer', 'Database Designer', 'Problem Solver', 'Hydro-Technical Engineer'];
+    if (typed) typed.textContent = roles[0];
+  });
 
   if (typed && !reduceMotion) {
     var roleIndex = 0;
@@ -196,7 +205,7 @@
       var text = btn.getAttribute('data-copy');
       var done = function () {
         btn.classList.add('is-copied');
-        showToast('Email address copied to clipboard');
+        showToast(isDari ? 'نشانی ایمیل کاپی شد' : 'Email address copied to clipboard');
         setTimeout(function () { btn.classList.remove('is-copied'); }, 2000);
       };
       if (navigator.clipboard && window.isSecureContext) {
@@ -243,7 +252,7 @@
     });
 
     if (invalid.length) {
-      note.textContent = 'Please fill in all fields with a valid email address.';
+      note.textContent = isDari ? 'لطفاً تمام خانه‌ها را با معلومات درست و نشانی معتبر ایمیل خانه‌پُری کنید.' : 'Please fill in all fields with a valid email address.';
       note.className = 'form-note is-error';
       invalid[0].focus();
       return;
@@ -254,7 +263,7 @@
       '?subject=' + encodeURIComponent(data.subject) +
       '&body=' + encodeURIComponent(bodyText);
 
-    note.textContent = 'Opening your email app… Thank you for reaching out!';
+    note.textContent = isDari ? 'برنامه ایمیل شما باز می‌شود؛ از تماس‌تان سپاس‌گزارم!' : 'Opening your email app… Thank you for reaching out!';
     note.className = 'form-note is-success';
     form.reset();
   });
