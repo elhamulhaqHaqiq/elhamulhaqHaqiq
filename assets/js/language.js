@@ -321,27 +321,21 @@
       });
     });
   }
-  function updatePhoneNumbers(dari) {
-    var persianDigits = '۰۱۲۳۴۵۶۷۸۹';
-    var country = document.querySelector('.phone-country-code');
-    var local = document.querySelector('.phone-local-number');
-
-    document.querySelectorAll('.phone-link, .phone-number, .phone-local-number, .phone-country-code').forEach(function (el) {
+  function updatePhoneNumbers() {
+    // The phone number in the Contact section is language-independent.
+    // Keep the country code and every digit in Western numerals.
+    var country = document.querySelector('.contact__list .phone-country-code');
+    var local = document.querySelector('.contact__list .phone-local-number');
+    var phone = document.querySelector('.contact__list .phone-number');
+    [country, local, phone].forEach(function (el) {
+      if (!el) return;
       el.setAttribute('dir', 'ltr');
       el.style.setProperty('direction', 'ltr', 'important');
       el.style.setProperty('unicode-bidi', 'isolate', 'important');
       el.style.setProperty('writing-mode', 'horizontal-tb', 'important');
     });
-
-    if (country) country.textContent = '+93 ';
-    if (local) {
-      var digits = (local.getAttribute('data-number') || '711645700').replace(/\\D/g, '');
-      var grouped = digits.length === 9
-        ? digits.slice(0, 3) + ' ' + digits.slice(3, 6) + ' ' + digits.slice(6)
-        : digits;
-      // Keep phone digits in Western numerals in both language modes.
-      local.textContent = grouped;
-    }
+    if (country) country.textContent = '+93';
+    if (local) local.textContent = '711645700';
   }
 
   function setLanguage(lang) {
@@ -350,7 +344,7 @@
     document.documentElement.dir = dari ? 'rtl' : 'ltr';
     document.documentElement.classList.toggle('lang-fa', dari);
     translateText(dari ? 'fa' : 'en');
-    updatePhoneNumbers(dari);
+    updatePhoneNumbers();
     btn.textContent = dari ? 'EN' : 'دری';
     btn.setAttribute('aria-label', dari ? 'Switch language to English' : 'تغییر زبان به دری');
     btn.title = dari ? 'English' : 'دری';
