@@ -207,6 +207,18 @@
   }
   function updatePhoneNumbers(dari) {
     var localDigits = '۰۱۲۳۴۵۶۷۸۹';
+    document.querySelectorAll('.phone-link').forEach(function (link) {
+      link.setAttribute('dir', 'ltr');
+      link.style.setProperty('direction', 'ltr', 'important');
+      link.style.setProperty('unicode-bidi', 'isolate', 'important');
+      link.style.setProperty('writing-mode', 'horizontal-tb', 'important');
+    });
+    document.querySelectorAll('.phone-number, .phone-local-number, .phone-country-code').forEach(function (el) {
+      el.setAttribute('dir', 'ltr');
+      el.style.setProperty('direction', 'ltr', 'important');
+      el.style.setProperty('unicode-bidi', 'isolate', 'important');
+      el.style.setProperty('writing-mode', 'horizontal-tb', 'important');
+    });
     document.querySelectorAll('.phone-local-number').forEach(function (el) {
       var number = el.getAttribute('data-number') || '';
       el.textContent = dari
