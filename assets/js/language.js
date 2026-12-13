@@ -321,12 +321,21 @@
       });
     });
   }
-  function updateContactDetails() {
+  function updateContactDetails(dari) {
     // Keep the email and phone display identical in both language modes.
     var email = document.querySelector('.contact__list a[href^="mailto:"]');
+    var labels = document.querySelectorAll('.contact__list li:nth-child(-n+2)>div>small');
     var country = document.querySelector('.contact__list .phone-country-code');
     var local = document.querySelector('.contact__list .phone-local-number');
     var phone = document.querySelector('.contact__list .phone-number');
+    labels.forEach(function (el) {
+      el.setAttribute('dir', dari ? 'rtl' : 'ltr');
+      el.style.setProperty('direction', dari ? 'rtl' : 'ltr', 'important');
+      el.style.setProperty('text-align', dari ? 'right' : 'left', 'important');
+      el.style.setProperty('align-self', 'stretch', 'important');
+      el.style.setProperty('width', '100%', 'important');
+      el.style.setProperty('unicode-bidi', 'isolate', 'important');
+    });
     [email, country, local, phone].forEach(function (el) {
       if (!el) return;
       el.setAttribute('dir', 'ltr');
@@ -346,7 +355,7 @@
     document.documentElement.dir = dari ? 'rtl' : 'ltr';
     document.documentElement.classList.toggle('lang-fa', dari);
     translateText(dari ? 'fa' : 'en');
-    updateContactDetails();
+    updateContactDetails(dari);
     btn.textContent = dari ? 'EN' : 'دری';
     btn.setAttribute('aria-label', dari ? 'Switch language to English' : 'تغییر زبان به دری');
     btn.title = dari ? 'English' : 'دری';
