@@ -205,12 +205,23 @@
       });
     });
   }
+  function updatePhoneNumbers(dari) {
+    var localDigits = '۰۱۲۳۴۵۶۷۸۹';
+    document.querySelectorAll('.phone-local-number').forEach(function (el) {
+      var number = el.getAttribute('data-number') || '';
+      el.textContent = dari
+        ? number.replace(/[0-9]/g, function (digit) { return localDigits[Number(digit)]; })
+        : number;
+    });
+  }
+
   function setLanguage(lang) {
     var dari = lang === 'fa';
     document.documentElement.lang = dari ? 'fa-AF' : 'en';
     document.documentElement.dir = dari ? 'rtl' : 'ltr';
     document.documentElement.classList.toggle('lang-fa', dari);
     translateText(dari ? 'fa' : 'en');
+    updatePhoneNumbers(dari);
     btn.textContent = dari ? 'EN' : 'دری';
     btn.setAttribute('aria-label', dari ? 'Switch language to English' : 'تغییر زبان به دری');
     btn.title = dari ? 'English' : 'دری';
@@ -220,7 +231,7 @@
     setLanguage(document.documentElement.lang === 'fa-AF' ? 'en' : 'fa');
   });
   var style = document.createElement('style');
-  style.textContent = '.language-toggle{min-width:42px;padding:0 10px;font-weight:700;font-size:13px}.lang-fa body{direction:rtl}.lang-fa .nav__links,.lang-fa .hero__meta,.lang-fa .about__facts,.lang-fa .contact__list{ text-align:right}.lang-fa .hero__content,.lang-fa .about__text,.lang-fa .contact__info,.lang-fa .contact__form{ text-align:right}.lang-fa .section__head{text-align:right}.lang-fa .timeline__card,.lang-fa .skill-card,.lang-fa .project-card,.lang-fa .edu-card,.lang-fa .award,.lang-fa .cert{text-align:right}.lang-fa .chips{direction:rtl}.lang-fa .eyebrow .mono{direction:ltr;display:inline-block}.lang-fa .hero__cta{justify-content:flex-start}.lang-fa .field{text-align:right}.lang-fa input,.lang-fa textarea{direction:rtl;text-align:right}.lang-fa .mock__body{direction:ltr}.lang-fa .logo{direction:ltr}';
+  style.textContent = '.language-toggle{min-width:42px;padding:0 10px;font-weight:700;font-size:13px}.lang-fa body{direction:rtl}.lang-fa .nav__links,.lang-fa .hero__meta,.lang-fa .about__facts,.lang-fa .contact__list{ text-align:right}.lang-fa .hero__content,.lang-fa .about__text,.lang-fa .contact__info,.lang-fa .contact__form{ text-align:right}.lang-fa .section__head{text-align:right}.lang-fa .timeline__card,.lang-fa .skill-card,.lang-fa .project-card,.lang-fa .edu-card,.lang-fa .award,.lang-fa .cert{text-align:right}.lang-fa .chips{direction:rtl}.lang-fa .eyebrow .mono{direction:ltr;display:inline-block}.lang-fa .hero__cta{justify-content:flex-start}.lang-fa .field{text-align:right}.lang-fa input,.lang-fa textarea{direction:rtl;text-align:right}.lang-fa .mock__body{direction:ltr}.lang-fa .logo{direction:ltr}.phone-number{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}.phone-link{direction:ltr;unicode-bidi:isolate}';
   document.head.appendChild(style);
   var saved = 'en';
   try { saved = localStorage.getItem('portfolio-language') || 'en'; } catch(e) {}
