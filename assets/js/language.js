@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var dict = {
-  "Skip to content": "رفتن به محتوای صفحه",
+  "Skip to content": "رفتن به محتوای اصلی",
   "Primary": "منوی اصلی",
   "About": "درباره من",
   "Skills": "مهارت‌ها",
@@ -10,10 +10,10 @@
   "Projects": "پروژه‌ها",
   "Education": "تحصیلات",
   "Awards": "افتخارات",
-  "Contact": "تماس",
+  "Contact": "تماس با من",
   "Download CV": "دانلود خلص سوانح",
   "Resume": "خلص سوانح",
-  "Available for software engineering roles": "آماده همکاری در بخش انجنیری نرم‌افزار",
+  "Available for software engineering roles": "برای کار در بخش انجنیری نرم‌افزار آماده هستم",
   "Hi, I'm": "سلام، من",
   "Software Engineer": "انجنیر نرم‌افزار",
   "Computer Science graduate who ": "فارغ علوم کمپیوتر که ",
@@ -21,17 +21,17 @@
   " at Aria University.": " در پوهنتون آریا.",
   "I build well-structured software — from database design to clean, responsive web": "من نرم‌افزارهای منظم و ساختاریافته می‌سازم؛ از طراحی پایگاه داده تا رابط‌های وب واکنش‌گرا",
   "interfaces — with an engineer's discipline for precision, planning and documentation.": "با دقت، برنامه‌ریزی و مستندسازی یک انجنیر.",
-  "View my work": "مشاهده پروژه‌ها",
+  "View my work": "دیدن پروژه‌ها",
   "Mazar-i-Sharif, Afghanistan": "مزارشریف، افغانستان",
   "#1 Ranked": "رتبه اول",
   "Computer Science": "علوم کمپیوتر",
   "Dual Bachelor's": "دو سند لیسانس",
   "CS & Engineering": "علوم کمپیوتر و انجنیری",
   "Bachelor's degrees": "اسناد لیسانس",
-  "Rank in CS, every semester": "رتبه اول در هر سمستر",
+  "Rank in CS, every semester": "مقام اول در تمام سمسترها",
   "Years of work experience": "سال تجربه کاری",
   "Certifications": "تصدیق‌نامه‌ها",
-  "Languages spoken": "زبان‌ها",
+  "Languages spoken": "زبان‌های مورد استفاده",
   "About me": "درباره من",
   "Engineering mindset, ": "دیدگاه انجنیری، ",
   "software focus": "تمرکز بر نرم‌افزار",
@@ -47,41 +47,41 @@
   "reporting — qualities I bring to every codebase. I've also taught computer science to high-school students": "ویژگی‌هایی که در هر پروژه نرم‌افزاری به‌کار می‌برم. همچنان علوم کمپیوتر را به شاگردان لیسه تدریس کرده‌ام",
   "and spent five years on WHO public-health campaigns, which shaped how I communicate, work in teams and": "و پنج سال در کمپاین‌های صحت عامه سازمان جهانی صحت کار کرده‌ام؛ تجربه‌ای که مهارت ارتباطی، کار تیمی و",
   "keep accurate records.": "ثبت دقیق معلومات را در من تقویت کرده است.",
-  "Location": "آدرس",
+  "Location": "موقعیت",
   "Email": "ایمیل",
   "Languages": "زبان‌ها",
-  "Status": "حالت",
-  "Open to opportunities": "آماده پذیرش فرصت‌های کاری",
+  "Status": "وضعیت",
+  "Open to opportunities": "آمادهٔ پذیرش فرصت‌های کاری",
   "Technical ": "تخنیکی ",
   "toolkit": "ابزارهای تخنیکی",
-  "What I studied, practiced and delivered across computer science, IT and engineering.": "آنچه در بخش علوم کمپیوتر، تکنالوژی معلوماتی و انجنیری آموخته و عملی کرده‌ام.",
+  "What I studied, practiced and delivered across computer science, IT and engineering.": "آنچه را در بخش علوم کمپیوتر، تکنالوژی معلوماتی و انجنیری آموخته، تمرین و عملی کرده‌ام.",
   "Software Development": "انکشاف نرم‌افزار",
-  "Designing and writing maintainable programs with solid computer-science fundamentals.": "طراحی و نوشتن برنامه‌های قابل نگهداری بر بنیاد اصول اساسی علوم کمپیوتر.",
+  "Designing and writing maintainable programs with solid computer-science fundamentals.": "طراحی و نوشتن برنامه‌هایی که بر بنیاد اصول اساسی علوم کمپیوتر، به‌آسانی قابل نگهداری باشند.",
   "Programming": "برنامه‌نویسی",
   "Object-Oriented Programming": "برنامه‌نویسی شی‌گرا",
   "Data Structures": "ساختمان داده‌ها",
   "Algorithms": "الگوریتم‌ها",
   "Web Development": "انکشاف وب",
-  "Building responsive, accessible interfaces for the web.": "ساخت رابط‌های وب واکنش‌گرا و قابل دسترس.",
+  "Building responsive, accessible interfaces for the web.": "ساختن رابط‌های وب واکنش‌گرا و قابل استفاده برای همه.",
   "Responsive Design": "طراحی واکنش‌گرا",
   "Web Applications": "برنامه‌های کاربردی وب",
   "Databases & Data": "پایگاه داده و معلومات",
-  "Modeling data, writing queries and turning records into insight.": "مدل‌سازی معلومات، نوشتن پرس‌وجوها و استخراج بینش از داده‌ها.",
+  "Modeling data, writing queries and turning records into insight.": "مدل‌سازی معلومات، نوشتن پرس‌وجوها و تبدیل داده‌ها به یافته‌های مفید.",
   "Database Design": "طراحی پایگاه داده",
   "Database Management": "مدیریت پایگاه داده",
   "Data Analysis": "تحلیل معلومات",
   "Systems & Networks": "سیستم‌ها و شبکه‌ها",
-  "Understanding how software runs — from the OS to the network.": "درک چگونگی اجرای نرم‌افزار؛ از سیستم‌عامل تا شبکه.",
+  "Understanding how software runs — from the OS to the network.": "آشنایی با چگونگی اجرای نرم‌افزار؛ از سیستم‌عامل تا شبکه.",
   "Computer Networks": "شبکه‌های کمپیوتر",
   "Operating Systems": "سیستم‌های عامل",
   "Cybersecurity Fundamentals": "مبانی امنیت سایبری",
   "IT Support": "حمایت تخنیکی IT",
-  "Keeping machines and users productive with hands-on troubleshooting.": "حل عملی مشکلات تخنیکی برای حفظ کارایی سیستم‌ها و کاربران.",
+  "Keeping machines and users productive with hands-on troubleshooting.": "حل عملی مشکلات برای حفظ کارایی کمپیوترها و کاربران.",
   "Hardware Troubleshooting": "رفع مشکلات سخت‌افزاری",
   "Software Troubleshooting": "رفع مشکلات نرم‌افزاری",
-  "Microsoft Office Suite": "مجموعه مایکروسافت آفیس",
+  "Microsoft Office Suite": "مجموعه برنامه‌های مایکروسافت آفیس",
   "Documentation & Delivery": "مستندسازی و ارائه",
-  "Clear specs, reports and plans that keep projects on track.": "تهیه مشخصات، گزارش‌ها و برنامه‌های روشن برای پیشبرد درست پروژه‌ها.",
+  "Clear specs, reports and plans that keep projects on track.": "تهیه مشخصات، گزارش‌ها و برنامه‌های روشن برای پیشبرد منظم پروژه‌ها.",
   "Technical Documentation": "مستندسازی تخنیکی",
   "Digital Record Keeping": "ثبت دیجیتالی سوابق",
   "Report Writing": "گزارش‌نویسی",
@@ -97,62 +97,62 @@
   "Engineering Drawing": "رسم انجنیری",
   "Quantity Estimation": "تخمین مقادیر",
   "Project Management": "مدیریت پروژه",
-  "Personal & Professional": "فردی و مسلکی",
-  "The skills that make teams work well together.": "مهارت‌هایی برای همکاری مؤثر در گروه‌ها.",
+  "Personal & Professional": "مهارت‌های فردی و مسلکی",
+  "The skills that make teams work well together.": "مهارت‌هایی که همکاری مؤثر در یک گروه را ممکن می‌سازند.",
   "Communication": "ارتباطات",
-  "Teamwork": "کار تیمی",
-  "Problem Solving": "حل مسئله",
+  "Teamwork": "کار گروهی",
+  "Problem Solving": "حل مشکل",
   "Time Management": "مدیریت زمان",
-  "Teaching & Mentoring": "تدریس و راهنمایی",
-  "Continuous Learning": "یادگیری مداوم",
+  "Teaching & Mentoring": "تدریس و رهنمایی",
+  "Continuous Learning": "یادگیری پیوسته",
   "Where I've ": "محل‌هایی که در آن ",
   "worked": "کار کرده‌ام",
   "Computer Teacher": "استاد کمپیوتر",
   "Vaccinator": "واکسیناتور",
-  "Taught computer science and information technology subjects to students at different educational levels.": "تدریس مضامین علوم کمپیوتر و تکنالوژی معلوماتی به شاگردان در سطوح مختلف آموزشی.",
-  "Prepared and delivered lessons, explaining computer concepts and practical skills.": "تهیه و ارائه درس‌ها و توضیح مفاهیم کمپیوتر و مهارت‌های عملی.",
-  "Supported students in developing their digital literacy and technical abilities.": "حمایت از شاگردان برای رشد سواد دیجیتالی و توانایی‌های تخنیکی.",
-  "Assessed learning progress, provided guidance and feedback, and maintained a positive, engaging learning environment.": "ارزیابی پیشرفت آموزشی، ارائه رهنمود و بازخورد و ایجاد فضای مثبت آموزشی.",
+  "Taught computer science and information technology subjects to students at different educational levels.": "مضامین علوم کمپیوتر و تکنالوژی معلوماتی را برای شاگردان در سطح‌های مختلف آموزشی تدریس کردم.",
+  "Prepared and delivered lessons, explaining computer concepts and practical skills.": "درس‌ها را آماده و ارائه کردم و مفاهیم کمپیوتر و مهارت‌های عملی را توضیح دادم.",
+  "Supported students in developing their digital literacy and technical abilities.": "شاگردان را در رشد سواد دیجیتالی و توانایی‌های تخنیکی‌شان همکاری کردم.",
+  "Assessed learning progress, provided guidance and feedback, and maintained a positive, engaging learning environment.": "پیشرفت درسی شاگردان را ارزیابی کردم، برای‌شان رهنمود و بازخورد دادم و محیط آموزشی مثبت و فعال را حفظ کردم.",
   "Teaching": "تدریس",
   "Mentoring": "راهنمایی",
-  "Participated in seasonal and campaign-based immunization programs, including Polio, Measles and COVID-19 vaccination campaigns.": "اشتراک در برنامه‌های واکسیناسیون موسمی و کمپاینی، به‌شمول کمپاین‌های پولیو، سرخکان و کووید-۱۹.",
-  "Administered vaccines according to established protocols.": "تطبیق واکسین‌ها مطابق طرزالعمل‌های تعیین‌شده.",
-  "Educated communities on vaccination and disease prevention and supported public-health awareness activities.": "آگاهی‌دهی به مردم درباره واکسیناسیون و پیشگیری از بیماری‌ها و حمایت از فعالیت‌های آگاهی‌دهی صحت عامه.",
-  "Maintained accurate records and worked on project-based assignments during assigned campaigns.": "حفظ سوابق دقیق و اجرای وظایف پروژه‌محور در جریان کمپاین‌های مربوطه.",
+  "Participated in seasonal and campaign-based immunization programs, including Polio, Measles and COVID-19 vaccination campaigns.": "در برنامه‌های واکسیناسیون موسمی و کمپاینی، به‌شمول کمپاین‌های پولیو، سرخکان و کووید-۱۹ اشتراک کردم.",
+  "Administered vaccines according to established protocols.": "واکسین‌ها را مطابق طرزالعمل‌های تعیین‌شده تطبیق کردم.",
+  "Educated communities on vaccination and disease prevention and supported public-health awareness activities.": "در مورد واکسیناسیون و پیشگیری از بیماری‌ها به مردم آگاهی دادم و از فعالیت‌های آگاهی‌دهی صحت عامه پشتیبانی کردم.",
+  "Maintained accurate records and worked on project-based assignments during assigned campaigns.": "سوابق را به‌گونه دقیق ثبت کردم و در جریان کمپاین‌های مربوط، وظایف تعیین‌شده را انجام دادم.",
   "Record Keeping": "ثبت سوابق",
   "Community Outreach": "ارتباط با جامعه",
   "Protocols": "طرزالعمل‌ها",
   "Things I've ": "کارهایی که ",
   "built & researched": "ساخته و تحقیق کرده‌ام",
-  "Featured · Final-year project": "پروژه برجسته · پروژه نهایی",
-  "A management platform that digitalizes transportation services between provinces. It gives transport": "یک پلتفرم مدیریتی برای دیجیتالی‌سازی خدمات ترانسپورتی بین ولایت‌ها. این سیستم به شرکت‌های ترانسپورتی امکان می‌دهد",
-  "companies one place to run their entire operation — from selling tickets to tracking vehicles — improving": "تمام فعالیت‌های خود را از فروش تکت تا پیگیری وسایط در یک محل مدیریت کنند و از این طریق",
-  "operational efficiency, simplifying transport processes and enabling better service management.": "کارایی عملیاتی را افزایش داده، روندهای ترانسپورتی را ساده و مدیریت خدمات را بهتر سازند.",
+  "Featured · Final-year project": "پروژه برجسته · پروژه سال آخر",
+  "A management platform that digitalizes transportation services between provinces. It gives transport": "یک سیستم مدیریتی برای دیجیتالی‌سازی خدمات ترانسپورتی میان ولایت‌ها است. این سیستم به شرکت‌های ترانسپورتی امکان می‌دهد",
+  "companies one place to run their entire operation — from selling tickets to tracking vehicles — improving": "تمام فعالیت‌های خود را، از فروش تکت تا پیگیری وسایط، در یک محل مدیریت کنند و از این طریق",
+  "operational efficiency, simplifying transport processes and enabling better service management.": "کارایی کاری را افزایش دهند، روندهای ترانسپورتی را ساده سازند و مدیریت خدمات را بهبود بخشند.",
   "Research · 2025": "تحقیق · ۲۰۲۵",
-  "An academic research study at Aria University examining how ChatGPT and other artificial-intelligence tools": "یک تحقیق علمی در پوهنتون آریا درباره بررسی تأثیر ChatGPT و ابزارهای هوش مصنوعی",
-  "affect the quality of scientific research — including their role in improving research efficiency,": "بر کیفیت تحقیقات علمی؛ به‌شمول نقش آن‌ها در افزایش مؤثریت پژوهش،",
-  "supporting academic activities and influencing the quality of scientific outputs.": "حمایت از فعالیت‌های اکادمیک و تأثیرگذاری بر کیفیت دستاوردهای علمی.",
+  "An academic research study at Aria University examining how ChatGPT and other artificial-intelligence tools": "یک تحقیق علمی در پوهنتون آریا که بررسی می‌کند ChatGPT و دیگر ابزارهای هوش مصنوعی چگونه",
+  "affect the quality of scientific research — including their role in improving research efficiency,": "بر کیفیت تحقیقات علمی تأثیر می‌گذارند؛ از جمله نقش آن‌ها در افزایش مؤثریت تحقیق،",
+  "supporting academic activities and influencing the quality of scientific outputs.": "پشتیبانی از فعالیت‌های اکادمیک و اثرگذاری بر کیفیت دستاوردهای علمی.",
   "Exhibition · 2025": "نمایشگاه · ۲۰۲۵",
-  "Took part in the Aria Technology Exhibition (ATX), Aria University's technology showcase, and was": "در نمایشگاه تکنالوژی آریا (ATX)، نمایشگاه تکنالوژی پوهنتون آریا، اشتراک کردم و",
-  "awarded a Certificate of Participation.": "تصدیق‌نامه اشتراک دریافت نمودم.",
+  "Took part in the Aria Technology Exhibition (ATX), Aria University's technology showcase, and was": "در نمایشگاه تکنالوژی آریا (ATX)، نمایشگاه دستاوردهای تکنالوژیکی پوهنتون آریا، اشتراک کردم و",
+  "awarded a Certificate of Participation.": "تصدیق‌نامه اشتراک دریافت کردم.",
   "Technology": "تکنالوژی",
   "Presentation": "ارائه",
   "Innovation": "نوآوری",
   "Learning · 2025": "یادگیری · ۲۰۲۵",
-  "Completed SoloLearn's HTML, CSS and JavaScript track — the same front-end stack used to build this": "دوره HTML، CSS و JavaScript پلتفرم SoloLearn را تکمیل کردم؛ همان ابزارهای فرانت‌اند که برای ساخت این",
-  "portfolio: semantic markup, modern responsive layouts and interactive behaviour.": "پورتفولیو استفاده شده‌اند: ساختار معنایی، طرح‌بندی واکنش‌گرا و قابلیت‌های تعاملی.",
+  "Completed SoloLearn's HTML, CSS and JavaScript track — the same front-end stack used to build this": "دوره HTML، CSS و JavaScript در SoloLearn را تکمیل کردم؛ همان ابزارهای فرانت‌اندی که برای ساخت این",
+  "portfolio: semantic markup, modern responsive layouts and interactive behaviour.": "نمونه‌کار استفاده شده‌اند؛ شامل ساختار معنایی، طرح‌بندی واکنش‌گرا و قابلیت‌های تعاملی.",
   "Academic ": "اکادمیک ",
-  "background": "پیشینه",
+  "background": "سابقه تحصیلی",
   "Bachelor of Computer Science": "لیسانس علوم کمپیوتر",
   "Bachelor of Hydro-Technical Engineering": "لیسانس انجنیری هایدروتخنیک",
-  "High School Diploma": "دیپلوم لیسه",
-  "Ranked #1": "مقام اول",
+  "High School Diploma": "دیپلوم فراغت از لیسه",
+  "Ranked #1": "دارنده مقام اول",
   "Engineering": "انجنیری",
-  "Top-ranked graduate": "فارغ‌التحصیل ممتاز",
-  "Native": "زبان مادری",
+  "Top-ranked graduate": "فارغ ممتاز",
+  "Native": "مسلط در حد زبان مادری",
   "Mother tongue": "زبان مادری",
-  "Independent user — listening, reading, speaking, writing": "کاربر مستقل — شنیدن، خواندن، صحبت کردن و نوشتن",
-  "Basic user — listening, reading, speaking, writing": "کاربر ابتدایی — شنیدن، خواندن، صحبت کردن و نوشتن",
+  "Independent user — listening, reading, speaking, writing": "کاربر مستقل؛ در مهارت‌های شنیدن، خواندن، صحبت‌کردن و نوشتن",
+  "Basic user — listening, reading, speaking, writing": "کاربر ابتدایی؛ در مهارت‌های شنیدن، خواندن، صحبت‌کردن و نوشتن",
   "Recognition": "افتخارات",
   "Honours, awards & ": "افتخارات، جوایز و ",
   "certifications": "تصدیق‌نامه‌ها",
@@ -164,76 +164,40 @@
   "Graduated as the top-ranked student, achieving outstanding academic performance.": "دوره لیسه را به‌عنوان شاگرد اول با عملکرد تحصیلی برجسته به پایان رساندم.",
   "Let's build something ": "بیایید باهم چیزی ",
   "together": "بسازیم",
-  "I'm open to software engineering roles, internships, freelance projects and collaborations.": "برای وظایف مهندسی نرم‌افزار، کارآموزی، پروژه‌های آزادکاری و همکاری آماده هستم.",
-  "Whether you have a question or an opportunity, my inbox is always open.": "اگر پرسشی یا فرصتی دارید، همیشه می‌توانید با من در تماس شوید.",
-  "Send a message": "ارسال پیام",
+  "I'm open to software engineering roles, internships, freelance projects and collaborations.": "برای فرصت‌های کاری در بخش انجنیری نرم‌افزار، کارآموزی، پروژه‌های آزادکاری و همکاری آماده هستم.",
+  "Whether you have a question or an opportunity, my inbox is always open.": "اگر پرسشی دارید یا با فرصت همکاری روبه‌رو هستید، می‌توانید با من در تماس شوید.",
+  "Send a message": "فرستادن پیام",
   "Your name": "نام شما",
-  "Your email": "ایمیل شما",
+  "Your email": "نشانی ایمیل شما",
   "Subject": "موضوع",
   "Message": "پیام",
-  "Send message": "ارسال پیام",
-  "This opens your email app with the message ready to send.": "این گزینه برنامه ایمیل شما را با پیام آماده ارسال باز می‌کند.",
+  "Send message": "فرستادن پیام",
+  "This opens your email app with the message ready to send.": "با انتخاب این گزینه، برنامهٔ ایمیل شما با پیام آمادهٔ فرستادن باز می‌شود.",
   "Designed & built with ": "طراحی و ساخته‌شده با ",
   "love": "علاقه",
-  "Back to top": "بازگشت به بالا"
-  "Web Developer": "انکشاف‌دهنده وب",
+  "Back to top": "بازگشت به بالا",
+  "Web Developer": "انکشاف‌دهندهٔ وب",
   "Database Designer": "طراح پایگاه داده",
-  "Problem Solver": "حل‌کننده مشکلات",
-  "Switch to light theme": "تغییر به زمینه روشن",
-  "Switch to dark theme": "تغییر به زمینه تاریک",
+  "Problem Solver": "حل‌کنندهٔ مشکل",
+  "Switch to light theme": "تغییر به حالت روشن",
+  "Switch to dark theme": "تغییر به حالت تاریک",
   "Close menu": "بستن فهرست",
-  "Open menu": "باز کردن فهرست",
+  "Open menu": "بازکردن فهرست",
   "Copy email address": "کاپی‌کردن نشانی ایمیل",
   "Email address copied to clipboard": "نشانی ایمیل کاپی شد",
-  "Please fill in all fields with a valid email address.": "لطفاً تمام خانه‌ها را با معلومات درست و نشانی معتبر ایمیل خانه‌پُری کنید.",
-  "Opening your email app… Thank you for reaching out!": "برنامه ایمیل شما باز می‌شود؛ از تماس‌تان سپاس‌گزارم!",
-  "John Doe": "نام شما",
+  "Please fill in all fields with a valid email address.": "لطفاً تمام خانه‌ها را با معلومات لازم و نشانی معتبر ایمیل خانه‌پُری کنید.",
+  "Opening your email app… Thank you for reaching out!": "برنامهٔ ایمیل شما باز می‌شود؛ از تماس‌تان سپاس‌گزارم!",
+  "John Doe": "نام شما را بنویسید",
   "john@example.com": "name@example.com",
   "Job opportunity / Project inquiry": "فرصت کاری / درخواست همکاری در پروژه",
-  "Tell me about your project or role…": "در مورد پروژه یا فرصت کاری‌تان معلومات بنویسید…",
+  "Tell me about your project or role…": "دربارهٔ پروژه یا فرصت کاری‌تان معلومات بنویسید…",
   "Highlights": "نکات برجسته",
-  "What I studied, practiced and delivered across computer science, IT and engineering.": "آنچه را در بخش علوم کمپیوتر، تکنالوژی معلوماتی و انجنیری آموخته، تمرین و عملی کرده‌ام.",
-  "Designing and writing maintainable programs with solid computer-science fundamentals.": "طراحی و نوشتن برنامه‌هایی که بر بنیاد اصول اساسی علوم کمپیوتر، به‌آسانی قابل نگهداری باشند.",
-  "Building responsive, accessible interfaces for the web.": "ساختن رابط‌های وب واکنش‌گرا و قابل استفاده برای همه.",
-  "Responsive Design": "طراحی واکنش‌گرا",
-  "Web Applications": "برنامه‌های کاربردی وب",
-  "Modeling data, writing queries and turning records into insight.": "مدل‌سازی معلومات، نوشتن پرس‌وجوها و تبدیل داده‌ها به یافته‌های مفید.",
-  "Understanding how software runs — from the OS to the network.": "آشنایی با چگونگی اجرای نرم‌افزار؛ از سیستم‌عامل تا شبکه.",
-  "Keeping machines and users productive with hands-on troubleshooting.": "حل عملی مشکلات برای حفظ کارایی کمپیوترها و کاربران.",
-  "Hardware Troubleshooting": "رفع مشکلات سخت‌افزاری",
-  "Software Troubleshooting": "رفع مشکلات نرم‌افزاری",
-  "Microsoft Office Suite": "مجموعه برنامه‌های مایکروسافت آفیس",
-  "Clear specs, reports and plans that keep projects on track.": "تهیه مشخصات، گزارش‌ها و برنامه‌های روشن برای پیشبرد منظم پروژه‌ها.",
-  "Digital Record Keeping": "ثبت دیجیتالی سوابق",
-  "Report Writing": "گزارش‌نویسی",
-  "Project Planning": "برنامه‌ریزی پروژه",
-  "A second discipline that sharpens analytical and design thinking.": "رشته دومی که توانایی تحلیل و طراحی را تقویت می‌کند.",
-  "Personal & Professional": "مهارت‌های فردی و مسلکی",
-  "The skills that make teams work well together.": "مهارت‌هایی که همکاری مؤثر در یک گروه را ممکن می‌سازند.",
-  "Communication": "ارتباطات",
-  "Teamwork": "کار گروهی",
-  "Problem Solving": "حل مشکلات",
-  "Time Management": "مدیریت زمان",
-  "Teaching & Mentoring": "تدریس و رهنمایی",
-  "Continuous Learning": "یادگیری پیوسته",
   "Rah-e-Noor Private High School": "لیسه خصوصی راه نور",
   "Dec 2025 — Jun 2026": "دسمبر ۲۰۲۵ — جون ۲۰۲۶",
   "Jul 2020 — Jul 2025": "جولای ۲۰۲۰ — جولای ۲۰۲۵",
-  "Taught computer science and information technology subjects to students at different educational levels.": "مضامین علوم کمپیوتر و تکنالوژی معلوماتی را برای شاگردان در سطح‌های مختلف آموزشی تدریس کردم.",
-  "Prepared and delivered lessons, explaining computer concepts and practical skills.": "درس‌ها را آماده و ارائه کردم و مفاهیم کمپیوتر و مهارت‌های عملی را توضیح دادم.",
-  "Supported students in developing their digital literacy and technical abilities.": "شاگردان را در رشد سواد دیجیتالی و توانایی‌های تخنیکی‌شان همکاری کردم.",
-  "Assessed learning progress, provided guidance and feedback, and maintained a positive, engaging learning environment.": "پیشرفت درسی شاگردان را ارزیابی کردم، برای‌شان رهنمود و بازخورد دادم و محیط آموزشی مثبت و فعال را حفظ کردم.",
   "World Health Organization (WHO)": "سازمان جهانی صحت (WHO)",
-  "Participated in seasonal and campaign-based immunization programs, including Polio, Measles and COVID-19 vaccination campaigns.": "در برنامه‌های واکسیناسیون موسمی و کمپاینی، به‌شمول کمپاین‌های پولیو، سرخکان و کووید-۱۹ اشتراک کردم.",
-  "Administered vaccines according to established protocols.": "واکسین‌ها را مطابق طرزالعمل‌های تعیین‌شده تطبیق کردم.",
-  "Educated communities on vaccination and disease prevention and supported public-health awareness activities.": "در مورد واکسیناسیون و پیشگیری از بیماری‌ها به مردم آگاهی دادم و از فعالیت‌های آگاهی‌دهی صحت عامه پشتیبانی کردم.",
-  "Maintained accurate records and worked on project-based assignments during assigned campaigns.": "سوابق را به‌گونه دقیق ثبت کردم و در جریان کمپاین‌های مربوط، وظایف تعیین‌شده را انجام دادم.",
-  "Featured · Final-year project": "پروژه برجسته · پروژه سال آخر",
   "Transport Management System": "سیستم مدیریت ترانسپورت",
   "Jun 2025 — Dec 2025": "جون ۲۰۲۵ — دسمبر ۲۰۲۵",
-  "A management platform that digitalizes transportation services between provinces. It gives transport": "یک سیستم مدیریتی برای دیجیتالی‌سازی خدمات ترانسپورتی میان ولایت‌ها است. این سیستم به شرکت‌های ترانسپورتی امکان می‌دهد",
-  "companies one place to run their entire operation — from selling tickets to tracking vehicles — improving": "تمام فعالیت‌های خود را، از فروش تکت تا پیگیری وسایط، در یک محل مدیریت کنند و از این طریق",
-  "operational efficiency, simplifying transport processes and enabling better service management.": "کارایی کاری را افزایش دهند، روندهای ترانسپورتی را ساده سازند و مدیریت خدمات را بهبود بخشند.",
   "Ticket booking": "رزرو تکت",
   "Passenger registration": "ثبت مسافران",
   "Driver records": "سوابق رانندگان",
@@ -261,25 +225,13 @@
   "Boarding": "سوارشدن مسافران",
   "Scheduled": "زمان‌بندی‌شده",
   "Impact of ChatGPT & AI Tools on Scientific Research Quality": "تأثیر ChatGPT و ابزارهای هوش مصنوعی بر کیفیت تحقیقات علمی",
-  "An academic research study at Aria University examining how ChatGPT and other artificial-intelligence tools": "یک تحقیق علمی در پوهنتون آریا که بررسی می‌کند ChatGPT و دیگر ابزارهای هوش مصنوعی چگونه",
-  "affect the quality of scientific research — including their role in improving research efficiency,": "بر کیفیت تحقیقات علمی تأثیر می‌گذارند؛ از جمله نقش آن‌ها در افزایش مؤثریت تحقیق،",
-  "supporting academic activities and influencing the quality of scientific outputs.": "پشتیبانی از فعالیت‌های اکادمیک و اثرگذاری بر کیفیت دستاوردهای علمی.",
   "Sep 2025 — Nov 2025 · Aria University": "سپتمبر ۲۰۲۵ — نوامبر ۲۰۲۵ · پوهنتون آریا",
   "Artificial Intelligence": "هوش مصنوعی",
   "Research Methodology": "روش تحقیق",
   "Aria Technology Exhibition (ATX)": "نمایشگاه تکنالوژی آریا (ATX)",
-  "Took part in the Aria Technology Exhibition (ATX), Aria University's technology showcase, and was": "در نمایشگاه تکنالوژی آریا (ATX)، نمایشگاه دستاوردهای تکنالوژیکی پوهنتون آریا، اشتراک کردم و",
-  "awarded a Certificate of Participation.": "تصدیق‌نامه اشتراک دریافت کردم.",
   "Dec 2025 · Aria University": "دسمبر ۲۰۲۵ · پوهنتون آریا",
   "Front-End Web Foundations": "مبانی فرانت‌اند وب",
-  "Completed SoloLearn's HTML, CSS and JavaScript track — the same front-end stack used to build this": "دوره HTML، CSS و JavaScript در SoloLearn را تکمیل کردم؛ همان ابزارهای فرانت‌اندی که برای ساخت این",
-  "portfolio: semantic markup, modern responsive layouts and interactive behaviour.": "نمونه‌کار استفاده شده‌اند؛ شامل ساختار معنایی، طرح‌بندی واکنش‌گرا و قابلیت‌های تعاملی.",
   "Jul 2025 · SoloLearn": "جولای ۲۰۲۵ · SoloLearn",
-  "background": "سابقه تحصیلی",
-  "Ranked #1": "دارنده مقام اول",
-  "Bachelor of Computer Science": "لیسانس علوم کمپیوتر",
-  "Bachelor of Hydro-Technical Engineering": "لیسانس انجنیری هایدروتخنیک",
-  "High School Diploma": "دیپلوم فراغت از لیسه",
   "Mar 2022 — Dec 2025": "مارچ ۲۰۲۲ — دسمبر ۲۰۲۵",
   "Sep 2022 — Jul 2026": "سپتمبر ۲۰۲۲ — جولای ۲۰۲۶",
   "Mazar-i-Sharif": "مزارشریف",
@@ -290,7 +242,6 @@
   "Dams & Hydraulic Structures": "بندها و سازه‌های هایدرولیکی",
   "Canals & Conveyance Systems": "کانال‌ها و سیستم‌های انتقال آب",
   "Construction Supervision": "نظارت ساختمانی",
-  "Top-ranked graduate": "فارغ ممتاز",
   "Wazir Mohammad Akbar Khan Boys High School": "لیسه پسرانه وزیر محمد اکبر خان",
   "2008 — 2020": "۲۰۰۸ — ۲۰۲۰",
   "Mathematics": "ریاضیات",
@@ -300,12 +251,8 @@
   "Computer Studies": "مطالعات کمپیوتر",
   "Languages & Literature": "زبان‌ها و ادبیات",
   "Persian": "دری",
-  "Native": "مسلط در حد زبان مادری",
   "B1": "B1",
-  "Independent user — listening, reading, speaking, writing": "کاربر مستقل؛ در مهارت‌های شنیدن، خواندن، صحبت‌کردن و نوشتن",
   "A2": "A2",
-  "Basic user — listening, reading, speaking, writing": "کاربر ابتدایی؛ در مهارت‌های شنیدن، خواندن، صحبت‌کردن و نوشتن",
-  "Honours, awards & ": "افتخارات، جوایز و ",
   "Jul 2026 · Aria & Balkh University": "جولای ۲۰۲۶ · پوهنتون‌های آریا و بلخ",
   "Dec 2020 · Wazir Mohammad Akbar Khan High School": "دسمبر ۲۰۲۰ · لیسه وزیر محمد اکبر خان",
   "Certificate of Completion in HTML, CSS and JavaScript": "تصدیق‌نامه تکمیل دوره HTML، CSS و JavaScript",
@@ -320,27 +267,30 @@
   "Wazir Mohammad Akbar Khan High School · Dec 2019": "لیسه وزیر محمد اکبر خان · دسمبر ۲۰۱۹",
   "Certificate of Appreciation for Academic & Classroom Activities": "تصدیق‌نامه تقدیر از فعالیت‌های علمی و صنفی",
   "Wazir Mohammad Akbar Khan High School · Jul 2019": "لیسه وزیر محمد اکبر خان · جولای ۲۰۱۹",
-  "Let's build something ": "بیایید چیزی را باهم ",
-  "I'm open to software engineering roles, internships, freelance projects and collaborations.": "برای فرصت‌های کاری در بخش انجنیری نرم‌افزار، کارآموزی، پروژه‌های آزادکاری و همکاری آماده هستم.",
-  "Whether you have a question or an opportunity, my inbox is always open.": "اگر پرسش یا پیشنهادی دارید، می‌توانید با من در تماس شوید.",
-  "Your email": "نشانی ایمیل شما",
-  "Send message": "فرستادن پیام",
-  "This opens your email app with the message ready to send.": "با انتخاب این گزینه، برنامه ایمیل شما همراه با پیام آماده فرستادن باز می‌شود.",
-  "Designed & built with ": "طراحی و ساخته‌شده با ",
   "Phone": "شماره تماس",
-  "Download CV": "دانلود خلص سوانح",
-  "Resume": "خلص سوانح",
-  "View my work": "دیدن پروژه‌ها",
-  "Years of work experience": "سال تجربه کاری",
-  "Languages spoken": "زبان‌های مورد استفاده",
-  "Open to opportunities": "آماده پذیرش فرصت‌های کاری",
   "from Aria University and ": " از پوهنتون آریا و ",
-  "from Balkh University — completed simultaneously.": " از پوهنتون بلخ که به‌گونه هم‌زمان تکمیل شده‌اند.",
+  "from Balkh University — completed simultaneously.": " از پوهنتون بلخ که به‌گونهٔ هم‌زمان تکمیل شده‌اند.",
+  "Elhamulhaq Haqiq": "الهام الحق حقیق",
+  "Elhamulhaq": "الهام الحق حقیق",
+  "Elhamulhaq Haqiq — home": "الهام الحق حقیق — صفحهٔ اصلی",
+  "Portrait of Elhamulhaq Haqiq": "تصویر الهام الحق حقیق",
+  "Switch language to Dari": "تغییر زبان به دری",
+  "Scroll to About section": "رفتن به بخش درباره من",
+  "Reporting": "گزارش‌دهی",
+  "Cybersecurity": "امنیت سایبری",
+  "Aria University": "پوهنتون آریا",
+  "Balkh University": "پوهنتون بلخ",
+  "English": "انگلیسی",
+  "Pashto": "پشتو",
+  "Technical": "تخنیکی",
+  "Academic": "اکادمیک",
+  "Hydro-Technical Engineer": "انجنیر هایدروتخنیک",
+  "Let's build something together": "بیایید باهم چیزی بسازیم",
 };
   var btn = document.getElementById('language-toggle');
   if (!btn) return;
   var original = new Map();
-  var attrs = ['placeholder','aria-label','title'];
+  var attrs = ['placeholder','aria-label','title','alt'];
   function translateText(lang) {
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     var nodes = [];
@@ -354,7 +304,7 @@
       });
       node.nodeValue = value;
     });
-    document.querySelectorAll('input,textarea,button,a,[aria-label],[title]').forEach(function(el){
+    document.querySelectorAll('input,textarea,button,a,[aria-label],[title],[alt]').forEach(function(el){
       attrs.forEach(function(attr){
         if (!el.hasAttribute(attr)) return;
         var key = 'data-original-' + attr;
@@ -367,6 +317,8 @@
   }
   function updatePhoneNumbers(dari) {
     var persianDigits = '۰۱۲۳۴۵۶۷۸۹';
+    var country = document.querySelector('.phone-country-code');
+    var local = document.querySelector('.phone-local-number');
 
     document.querySelectorAll('.phone-link, .phone-number, .phone-local-number, .phone-country-code').forEach(function (el) {
       el.setAttribute('dir', 'ltr');
@@ -375,12 +327,16 @@
       el.style.setProperty('writing-mode', 'horizontal-tb', 'important');
     });
 
-    document.querySelectorAll('.phone-country-code, .phone-local-number').forEach(function (el) {
-      var number = el.getAttribute('data-number') || '';
-      el.textContent = dari
-        ? number.replace(/[0-9]/g, function (digit) { return persianDigits[Number(digit)]; })
-        : number;
-    });
+    if (country) country.textContent = '+93 ';
+    if (local) {
+      var digits = (local.getAttribute('data-number') || '711645700').replace(/\\D/g, '');
+      var grouped = digits.length === 9
+        ? digits.slice(0, 3) + ' ' + digits.slice(3, 6) + ' ' + digits.slice(6)
+        : digits;
+      local.textContent = dari
+        ? grouped.replace(/[0-9]/g, function (digit) { return persianDigits[Number(digit)]; })
+        : grouped;
+    }
   }
 
   function setLanguage(lang) {
@@ -393,9 +349,13 @@
     btn.textContent = dari ? 'EN' : 'دری';
     btn.setAttribute('aria-label', dari ? 'Switch language to English' : 'تغییر زبان به دری');
     btn.title = dari ? 'English' : 'دری';
-    document.title = dari ? 'الهام‌الحق حقیق — انجنیر نرم‌افزار' : 'Elhamulhaq Haqiq — Software Engineer';
+    document.title = dari ? 'الهام الحق حقیق — انجنیر نرم‌افزار' : 'Elhamulhaq Haqiq — Software Engineer';
     var description = document.querySelector('meta[name="description"]');
-    if (description) description.content = dari ? 'الهام‌الحق حقیق — انجنیر نرم‌افزار و فارغ علوم کمپیوتر از مزارشریف، افغانستان.' : 'Elhamulhaq Haqiq — Software Engineer and Computer Science graduate from Mazar-i-Sharif, Afghanistan.';
+    if (description) description.content = dari ? 'الهام الحق حقیق — انجنیر نرم‌افزار و فارغ رشتهٔ علوم کمپیوتر از مزارشریف، افغانستان.' : 'Elhamulhaq Haqiq — Software Engineer and Computer Science graduate from Mazar-i-Sharif, Afghanistan.';
+    var ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = dari ? 'الهام الحق حقیق — انجنیر نرم‌افزار' : 'Elhamulhaq Haqiq — Software Engineer';
+    var ogDescription = document.querySelector('meta[property="og:description"]');
+    if (ogDescription) ogDescription.content = dari ? 'فارغ رشتهٔ علوم کمپیوتر از پوهنتون آریا؛ دارندهٔ مقام اول در تمام سمسترها. سازندهٔ نرم‌افزارهای منظم و قابل اعتماد.' : 'Computer Science graduate ranked first in every semester at Aria University. Building reliable, well-structured software.';
     document.dispatchEvent(new CustomEvent('portfolio-language-change', { detail: { language: dari ? 'fa' : 'en' } }));
     try { localStorage.setItem('portfolio-language', dari ? 'fa' : 'en'); } catch(e) {}
   }
@@ -405,6 +365,22 @@
   var style = document.createElement('style');
   style.textContent = '.language-toggle{min-width:42px;padding:0 10px;font-weight:700;font-size:13px}.lang-fa body{direction:rtl}.lang-fa .nav__links,.lang-fa .hero__meta,.lang-fa .about__facts,.lang-fa .contact__list{ text-align:right}.lang-fa .hero__content,.lang-fa .about__text,.lang-fa .contact__info,.lang-fa .contact__form{ text-align:right}.lang-fa .section__head{text-align:right}.lang-fa .timeline__card,.lang-fa .skill-card,.lang-fa .project-card,.lang-fa .edu-card,.lang-fa .award,.lang-fa .cert{text-align:right}.lang-fa .chips{direction:rtl}.lang-fa .eyebrow .mono{direction:ltr;display:inline-block}.lang-fa .hero__cta{justify-content:flex-start}.lang-fa .field{text-align:right}.lang-fa input,.lang-fa textarea{direction:rtl;text-align:right}.lang-fa .mock__body{direction:ltr}.lang-fa .logo{direction:ltr}.phone-number{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}.phone-link{direction:ltr;unicode-bidi:isolate}';
   document.head.appendChild(style);
+  function refreshDynamicLabels() {
+    var dari = document.documentElement.lang === 'fa-AF';
+    var theme = document.getElementById('theme-toggle');
+    var nav = document.getElementById('nav-toggle');
+    if (theme) theme.setAttribute('aria-label', dari
+      ? (document.documentElement.getAttribute('data-theme') === 'dark' ? 'تغییر به حالت روشن' : 'تغییر به حالت تاریک')
+      : (document.documentElement.getAttribute('data-theme') === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'));
+    if (nav) nav.setAttribute('aria-label', dari
+      ? (document.body.classList.contains('nav-open') ? 'بستن فهرست' : 'بازکردن فهرست')
+      : (document.body.classList.contains('nav-open') ? 'Close menu' : 'Open menu'));
+  }
+  var themeButton = document.getElementById('theme-toggle');
+  var navButton = document.getElementById('nav-toggle');
+  if (themeButton) themeButton.addEventListener('click', function () { window.setTimeout(refreshDynamicLabels, 0); });
+  if (navButton) navButton.addEventListener('click', function () { window.setTimeout(refreshDynamicLabels, 0); });
+
   var saved = 'en';
   try { saved = localStorage.getItem('portfolio-language') || 'en'; } catch(e) {}
   setLanguage(saved === 'fa' ? 'fa' : 'en');
