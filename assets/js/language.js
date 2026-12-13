@@ -206,23 +206,19 @@
     });
   }
   function updatePhoneNumbers(dari) {
-    var localDigits = '०१२३४५६७८९';
-    document.querySelectorAll('.phone-link').forEach(function (link) {
-      link.setAttribute('dir', 'ltr');
-      link.style.setProperty('direction', 'ltr', 'important');
-      link.style.setProperty('unicode-bidi', 'isolate', 'important');
-      link.style.setProperty('writing-mode', 'horizontal-tb', 'important');
-    });
-    document.querySelectorAll('.phone-number, .phone-local-number, .phone-country-code').forEach(function (el) {
+    var persianDigits = '۰۱۲۳۴۵۶۷۸۹';
+
+    document.querySelectorAll('.phone-link, .phone-number, .phone-local-number, .phone-country-code').forEach(function (el) {
       el.setAttribute('dir', 'ltr');
       el.style.setProperty('direction', 'ltr', 'important');
       el.style.setProperty('unicode-bidi', 'isolate', 'important');
       el.style.setProperty('writing-mode', 'horizontal-tb', 'important');
     });
-    document.querySelectorAll('.phone-local-number').forEach(function (el) {
+
+    document.querySelectorAll('.phone-country-code, .phone-local-number').forEach(function (el) {
       var number = el.getAttribute('data-number') || '';
       el.textContent = dari
-        ? number.replace(/[0-9]/g, function (digit) { return localDigits[Number(digit)]; })
+        ? number.replace(/[0-9]/g, function (digit) { return persianDigits[Number(digit)]; })
         : number;
     });
   }
